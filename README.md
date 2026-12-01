@@ -1,0 +1,2 @@
+# ESERCIZIO_CONSUMO_API
+sono bello
